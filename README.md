@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/banner.png" alt="GramGifts SDK for Python" width="840">
+  <img src="https://i.ibb.co/yFxrqPnR/py-banner.png" alt="GramGifts SDK for Python" width="840">
 </p>
 
 <h1 align="center">GramGifts SDK for Python</h1>
@@ -7,7 +7,7 @@
 <p align="center">
   <img alt="SDK version 1.0.0" src="https://img.shields.io/badge/SDK-1.0.0-3776AB">
   <img alt="Python 3.11+" src="https://img.shields.io/badge/Python-3.11%2B-3776AB?logo=python&logoColor=white">
-  <img alt="gramgifts" src="https://img.shields.io/badge/PyPI-gramgifts-006DAD?logo=pypi">
+  <a href="https://pypi.org/project/gramgifts/"><img alt="gramgifts" src="https://img.shields.io/badge/PyPI-gramgifts-006DAD?logo=pypi"></a>
   <a href="LICENSE"><img alt="MIT license" src="https://img.shields.io/badge/License-MIT-2D8A59"></a>
 </p>
 
