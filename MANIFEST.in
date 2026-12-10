@@ -1,0 +1,3 @@
+include README.md LICENSE assets/banner.png
+include spec/openapi.json
+recursive-include tests *.py

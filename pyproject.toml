@@ -1,0 +1,47 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "gramgifts"
+dynamic = ["version"]
+description = "Official synchronous and asynchronous Python client for the GramGifts API."
+readme = "README.md"
+requires-python = ">=3.11"
+license = "MIT"
+license-files = ["LICENSE"]
+dependencies = ["httpx>=0.28.1,<1"]
+authors = [{name = "GramGifts"}]
+keywords = ["gramgifts", "telegram", "gifts", "api", "sdk", "collectibles", "market-data", "ton"]
+classifiers = [
+    "Development Status :: 5 - Production/Stable",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Programming Language :: Python :: 3.13",
+    "Programming Language :: Python :: 3.14",
+    "Typing :: Typed",
+]
+
+[project.urls]
+Homepage = "https://gramgifts.org"
+Documentation = "https://gramgifts.org/api-reference"
+Repository = "https://github.com/GRAM-GIFTS/gramgifts-sdk-python"
+Issues = "https://github.com/GRAM-GIFTS/gramgifts-sdk-python/issues"
+
+[tool.setuptools.dynamic]
+version = {attr = "gramgifts._version.__version__"}
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.setuptools.package-data]
+gramgifts = ["py.typed"]
+
+[tool.ruff]
+line-length = 100
+target-version = "py311"
+
+[tool.mypy]
+python_version = "3.11"
+strict = true
